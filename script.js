@@ -3,17 +3,17 @@ const songs = [
   {
     title: "Angel eyes",
     artist: "AND ONE",
-    src: "YOUR_AUTHORIZED_AUDIO_FILE_1.mp3"
+    src: "Angeleyes.mp3"
   },
   {
     title: "Mascara - slowed",
     artist: "Deftones",
-    src: "YOUR_AUTHORIZED_AUDIO_FILE_2.mp3"
+    src: "mascara.mp3"
   },
   {
     title: "How deep is your love? - reverb",
     artist: "Mitski",
-    src: "YOUR_AUTHORIZED_AUDIO_FILE_3.mp3"
+    src: "MITSKI.mp3"
   }
 ];
 
